@@ -24,5 +24,5 @@ All my designs, code and build files are free and open, and they'll stay that wa
 
 - ⭐ Star a repo, or share your build in Issues / Discord
 - 🚀 Boost or post a make of my models on [MakerWorld](https://makerworld.com/en/@DrewFergDesigns) (boosts are free for you)
-- ☕ [Ko-fi](https://ko-fi.com/drewferg11) or [GitHub Sponsors](https://github.com/sponsors/DrewFerg11) if you feel like it. It also makes it easier to convince my wife about the next 3D printer 😄
+- ☕ [Ko-fi](https://ko-fi.com/drewferg11) or [GitHub Sponsors](https://github.com/sponsors/DrewFerg11) if you feel like it. Fair warning: enough support and I'll be telling my wife we *need* another printer 😄
 - 🛒 Rather not build it yourself? Some parts of my projects are available on my [Etsy shop](https://www.etsy.com/shop/DrewFergDesigns).
